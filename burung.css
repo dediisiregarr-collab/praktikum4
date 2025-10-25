@@ -1,0 +1,97 @@
+
+
+body {
+  font-family: 'Playfair Display', sans-serif;
+  background: linear-gradient(to right, darkcyan, #c3cfe2);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgba(74, 124, 89, 0.85);
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+  
+header h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+header p {
+  font-size: 18px;
+  font-style: italic;
+}
+
+
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+}
+
+
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+.card h2 {
+  color: #4a7c59;
+  margin-bottom: 12px;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+.caption {
+  text-align: center;
+  font-style: italic;
+  color: #555;
+  margin-top: 8px;
+}
+
+
+blockquote {
+  font-style: italic;
+  border-left: 4px solid #4a7c59;
+  padding-left: 15px;
+  color: #2e2e2e;
+  background: rgba(74, 124, 89, 0.05);
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 28px;
+  }
+  header p {
+    font-size: 16px;
+  }
+  .card {
+    padding: 15px;
+  }
+}
